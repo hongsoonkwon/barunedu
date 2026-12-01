@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>바른안전교육원 | 심폐소생술·응급처치 전문 안전교육</title>
+<meta name="description" content="올바른 안전교육, 생명을 지키는 첫걸음. 심폐소생술(CPR)·AED·응급처치·어린이안전교육 기관 맞춤형 방문교육 및 출강교육.">
+<meta name="keywords" content="심폐소생술 교육, CPR 교육, 응급처치 교육, 경기도 심폐소생술 교육, 기업 응급처치 출강, 어린이집 응급처치 교육">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 4l24 8v20c0 14-10 24-24 28C18 56 8 46 8 32V12z' fill='%23152748'/%3E%3Cpath d='M28 18h8v10h10v8H36v10h-8V36H18v-8h10z' fill='%23d8263f' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="style.css">
+<script src="layout.js"></script>
+<script>
+/* 인트로 로딩 화면은 방문당 한 번만 */
+try { if (sessionStorage.getItem('intro')) document.documentElement.classList.add('no-loader'); sessionStorage.setItem('intro', 1); } catch (_) {}
+</script>
+</head>
+<body>
+<site-header></site-header>
+
+<!-- Preloader -->
+<div id="loader">
+  <div class="loader-inner">
+    <svg class="loader-shield" viewBox="0 0 64 72"><use href="#shield"/></svg>
+    <svg class="loader-ecg" viewBox="0 0 300 60"><path d="M0 30H90l8-4 6 4h14l8-26 12 52 10-26h16l8-4 6 4H300"/></svg>
+    <p>BARUN SAFETY EDUCATION CENTER</p>
+  </div>
+</div>
+
+<main class="home">
+
+<section class="hero" id="hero">
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="hero-grid"></div>
+  <div class="orb o1"></div><div class="orb o2"></div>
+
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <span class="eyebrow"><i class="dot"></i> 심폐소생술 · AED · 응급처치 전문 교육기관</span>
+      <h1>
+        <span class="line"><span>올바른 안전교육,</span></span>
+        <span class="line"><span><em>생명을 지키는</em></span></span>
+        <span class="line"><span>첫걸음.</span></span>
+      </h1>
+      <p class="lead">심폐소생술부터 응급처치까지,<br>교육 대상과 환경에 맞춘 전문 안전교육.</p>
+      <div class="cta-row">
+        <a href="apply.html?mode=visit" class="btn btn-red btn-lg magnetic"><b>교육원 방문교육 신청</b><span>→</span></a>
+        <a href="apply.html?mode=dispatch" class="btn btn-ghost btn-lg magnetic"><b>기관 출강교육 신청</b><span>→</span></a>
+      </div>
+      <ul class="trust">
+        <li>기업 · 학교 · 어린이집</li><li>요양시설 · 공공기관</li><li>단체 맞춤 견적</li>
+      </ul>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="monitor">
+        <div class="mon-top"><span class="live"><i></i>LIVE</span><span>CPR RHYTHM</span></div>
+        <svg class="ecg" viewBox="0 0 400 120" preserveAspectRatio="none">
+          <defs><linearGradient id="eg" x1="0" x2="1"><stop offset="0" stop-color="#ff4d63" stop-opacity="0"/><stop offset=".5" stop-color="#ff4d63"/><stop offset="1" stop-color="#fff"/></linearGradient></defs>
+          <path id="ecgPath" d="M0 60H70l8-6 8 6h20l8-8 8 8h12l6-44 12 92 10-62 6 14h46l8-6 8 6h20l8-8 8 8h12l6-44 12 92 10-62 6 14H400"/>
+        </svg>
+        <div class="mon-bottom">
+          <div><small>BPM</small><strong id="bpm">110</strong></div>
+          <div><small>압박 깊이</small><strong>5~6<u>cm</u></strong></div>
+          <div><small>AED</small><strong class="ok">READY</strong></div>
+        </div>
+      </div>
+      <div class="heart-card">
+        <div class="heart"><svg viewBox="0 0 64 72"><use href="#shield"/></svg></div>
+        <div class="rings"><i></i><i></i><i></i></div>
+        <p>분당 <b>100~120회</b> 압박</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="track">
+    <span>CPR</span><span>AED</span><span>응급처치</span><span>영유아 응급처치</span><span>기관 맞춤형 교육</span><span>출강교육</span><span>방문교육</span>
+    <span>CPR</span><span>AED</span><span>응급처치</span><span>영유아 응급처치</span><span>기관 맞춤형 교육</span><span>출강교육</span><span>방문교육</span>
+  </div>
+</div>
+
+</main>
+
+<site-footer></site-footer>
+<script src="main.js"></script>
+</body>
+</html>
